@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Game architecture
+- Keep the imported pixel button game in `src/components/PixelButton.tsx` and `src/lib/stack/`; the home route hosts it without a separate React entry point.
+- Initialize canvas rendering and Web Audio only in browser effects or input handlers so the game remains compatible with SSR.

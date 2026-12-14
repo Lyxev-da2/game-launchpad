@@ -1,0 +1,30 @@
+[
+  {
+    "capability": "game",
+    "source": "src/components/PixelButton.tsx and src/lib/stack",
+    "outcome": "Preserve canvas rendering, pointer and keyboard controls, gold counter and synthesized audio; build checks and browser mouse, keyboard, mobile checks passed",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "data and accounts",
+    "source": "Source inspected: no database, authentication or stored records",
+    "outcome": "Not required",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "services and assets",
+    "source": "Source inspected: procedural pixels and Web Audio, no external providers or bundled media",
+    "outcome": "Not required",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "runtime and verification",
+    "source": "React/Vite source",
+    "outcome": "Adapt to existing TanStack home page; build checks and browser mouse, keyboard, mobile checks passed",
+    "status": "verified",
+    "next_action": ""
+  }
+]
